@@ -1,0 +1,2 @@
+import { updatePassword } from '../actions'; import { AuthInput, AuthShell } from '../_form';
+export default function Reset(){return <AuthShell title="تعيين كلمة مرور جديدة"><form action={updatePassword}><AuthInput name="password" label="كلمة المرور الجديدة (10 أحرف على الأقل)" type="password" autoComplete="new-password"/><button className="btn btn-primary mt-7 w-full">حفظ كلمة المرور</button></form></AuthShell>;}
